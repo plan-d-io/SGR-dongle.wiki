@@ -3,12 +3,25 @@ The Daikin Altherma version of the SGR dongle sports a power and data interface 
 What you will need:
 - The Altherma SGR dongle
 - A PTH cable
-- (Recommended:) several meter of cable containing at least 2 twisted wire pairs + some wire screw terminals
+- (Recommended:) several meter of cable containing at least 2 twisted wire pairs 
+- (Recommended:) some wire screw terminals
 
 # Step 1: open up the heat pump
 Follow instructions here.
 
 # Step 2: connect the SGR contacts
+We recommend to run twisted pair cabling from the heat pump SGR contacts to the outside of the heat pump, so the SGR dongle can be placed outside of the metal heat pump chassis. This greatly improves wifi reception by the dongle.
 
 # Step 3: connect the power and data cable
-Locate the X10 connector on the mainboard
+Locate the X10A connector on the mainboard. This is a 5-pin shrouded connector placed semi-central on the heat pump logic control board.
+The X10A connector has the following pin-out:
+X10A | ESP32
+-- | --
+1-5V | 5V - VIN Can supply voltage for the ESP32 :)
+2-TX | RX_PIN Default GPIO 16. Prefer RX2 of your board.
+3-RX | TX_PIN Default GPIO 17. Prefer TX2 of your board.
+4-NC | Not connected
+5-GND | GND
+
+Plug in the PTH cable, respecting the polarity of the connector. Be careful not to bend any pins!
+We recommend to run twisted pair cabling from the X10 connector to the outside of the heat pump, so the SGR dongle can be placed outside of the metal heat pump chassis. This greatly improves wifi reception by the dongle. Use screw terminals to securely connect the PTH cable to this twisted pair cabling.
