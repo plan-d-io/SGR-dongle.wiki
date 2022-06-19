@@ -1,0 +1,1 @@
+This wiki contains the installation and configuration instructions for pre-built SGR dongles or dongles built according to the DIY instructions.
