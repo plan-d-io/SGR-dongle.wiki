@@ -5,10 +5,10 @@ What you will need:
 - A PTH cable
 - (Recommended:) several meter of cable containing at least 2 twisted wire pairs + some wire screw terminals
 
-#Step 1: open up the heat pump
+# Step 1: open up the heat pump
 Follow instructions here.
 
-#Step 2: connect the SGR contacts
+# Step 2: connect the SGR contacts
 
-#Step 3: connect the power and data cable
+# Step 3: connect the power and data cable
 Locate the X10 connector on the mainboard
