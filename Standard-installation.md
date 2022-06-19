@@ -1,0 +1,1 @@
+Instructions for a standard installation
