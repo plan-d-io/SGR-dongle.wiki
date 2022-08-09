@@ -74,6 +74,8 @@ X10A | ESP32
 - On the BRP adapter, locate the `X3A` connector (with additional `P/P1`and `N/P2` labels)
 - Run a single pair of twisted wire between the `A2P USER INTERFACE` terminal on the mainboard to the `X3A` connector on the BRP adapter. Polarity doesn't matter.
 
+![](images/sgr_p1p2.PNG)
+
 ## Step 4: finalising
 - Make sure all new or modified connections are safe and secure
 - Close up the heat pump again
