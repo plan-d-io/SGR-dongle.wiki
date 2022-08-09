@@ -1,0 +1,1 @@
+Older versions of the Daikin Altherma 3 do not have integrated SGR contacts, but require the [BRP069A61 LAN adapter](https://www.daikin.be/nl_be/producten/brp069a61.html)
