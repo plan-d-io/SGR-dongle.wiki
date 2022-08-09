@@ -41,6 +41,9 @@ The end result should look something like this.
 ## Step 2: connect the cookie to the Altherma mainboard
 - Disconnect power from the heat pump
 - Open up the heat pump to gain access to the main circuit board.
+
+![](images/sgr_x10a.PNG)
+
 - Locate the X10A connector on the mainboard. This is a 5-pin shrouded connector placed semi-central on the heat pump circuit board.  
   The X10A connector has the following pin-out:  
 
@@ -53,6 +56,9 @@ X10A | ESP32
 5-GND | GND
 
   Depending on the version number of your Altherma 3, the X10A might be upside down. Locate pin #1 by looking for the encircled 1 printed on the circuit board.
+
+![](images/sgr_x10a_pin1.PNG)
+
 - Plug in the PTH cable, respecting the polarity of the connector. Be careful not to bend any pins!
 - Run a cable with at least 4 wires from the inside of the heat pump to the location you want to place the BRP adapter
 - Use the pluggable terminal blocks (or some other reliable form of connection) to connect the wire ends of the PTH cable to the cable running to the SGR cookie in the adapter. You only need to connect the 4 signal wires, you can cut off or wire wrap the `NC` wire (so it doesn't touch anything on the circuit board).
