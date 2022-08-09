@@ -6,7 +6,7 @@ The main function of the BRP LAN adapter is to add network connectivity to your 
 
 The (green) X1A connector provides the SGR contacts. In contrast to the SGR contacts in newer Altherma heat pumps, these are **not** potential-free contacts, but require a 230V mains signal to function (the `a2` connection on the schematic). This was probably designed to be connected to smart WiFi power outlets. The manual stipulates you need to secure this connection with a fast acting 100mA-6A fuse.
 
-The BRP LAN adapter X3A connector must be hooked up to to the P1/P2 or A2P user interface of the heat pump, which also connects to the room thermostat. You can connect both the adapter and the thermostat in parallel. Power to the adapter is provided trough this interface.
+The BRP LAN adapter X3A connector must be hooked up to the P1/P2 or A2P user interface of the heat pump, which also connects to the room thermostat. You can connect both the adapter and the thermostat in parallel. Power to the adapter is provided trough this interface.
 
 # Materials required
 - SGR cookie with relay unit
