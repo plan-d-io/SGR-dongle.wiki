@@ -35,6 +35,7 @@ The BRP LAN adapter X3A connector must be hooked up to the P1/P2 or A2P user int
 - Connect the cookie relay unit to the SGR cookie.  
 
 The end result should look something like this.  
+
 ![](images/sgr_prepared_brp.PNG)
 
 ## Step 2: connect the cookie to the Altherma mainboard
