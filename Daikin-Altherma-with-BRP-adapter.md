@@ -21,7 +21,7 @@ The BRP LAN adapter connects to the P1/P2 or A2P user interface, which also conn
 - Break off one of the cable entry points of the adapter enclosure. Unpack a cable gland. Make a hole in it with a screwdriver.
 - Run the wire end of the mains power cord several centimetres through the gland. Mount the cable gland in the adapter enclosure.
 - Securely insert the wire ends of the power cord into the green connector terminal, so the mains wires are connected to the first `L` and `N` terminals.
-`You need to press the orange part of the connector in with a small flat-headed screwdriver. This opens up the terminal below it, so you can insert the blank copper part of the wire`
+> You need to press the orange part of the connector in with a small flat-headed screwdriver. This opens up the terminal below it, so you can insert the blank copper part of the wire
 - Cut off 4 pieces of flexible wire to around 5cm length. Denude the wires at both ends. This will be used to connect the relay unit to the SGR connector.
 - Securely insert the 4 wires into the `SG0` and `L`, and `SG1` and `L` terminals.
 - Slide, press and click the green terminal onto the PCB. Mount the PCB into the adapter enclosure with the 4 provided screws.
