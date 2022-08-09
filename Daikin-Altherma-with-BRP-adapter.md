@@ -12,7 +12,7 @@ The BRP LAN adapter connects to the P1/P2 or A2P user interface, which also conn
 - Suitable cartridge fuse, 230V max 6A, e.g. [Farnell ref 1354593](https://be.farnell.com/littelfuse/0234005-mxp/fuse-medium-delay-5a/dp/1354593)
 - Mains Power Cord with wire ends, e.g. [Farnell ref 1124386](https://be.farnell.com/volex/x-285663a/power-cord-euro-plug-to-bare-end/dp/1124386)
 - Some 0,75-1.5mm² flexible electrical wires
-- A JST-XH 5p wire-ended connector
+- A JST-XH 5p wire-ended connector, e.g. [Tinytronics ref 002020](https://www.tinytronics.nl/shop/nl/kabels-en-connectoren/kabels-en-adapters/jst-compatible/jst-xh-connector-met-kabel-en-printplaatconnector-5-pins)
 - Several meters of 4- or 8-wire twister pair cable
 - (Optional) 4-pins solderless pluggable terminal blocks, e.g. [these from AliExpress](https://www.aliexpress.com/item/1005002177999631.html)
 
