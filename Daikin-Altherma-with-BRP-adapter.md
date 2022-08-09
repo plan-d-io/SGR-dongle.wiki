@@ -21,7 +21,7 @@ The BRP LAN adapter X3A connector must be hooked up to the P1/P2 or A2P user int
 
 # Assembly instructions
 ## Step 1: prepare the BRP LAN adapter
-- Unpack the adapter. Unpack the green connector terminal. This connector slides on and clicks onto the copper SGR contacts on the adapter PCB. However it is easier to first connect the wires before clicking it onto the PCB.
+- Unpack the adapter. Unpack the green connector terminal. This connector slides on and clicks onto the copper X1A SGR contacts on the adapter PCB. However it is easier to first connect the wires before clicking it onto the PCB.
 - Break off one of the cable entry points of the adapter enclosure. Unpack a cable gland. Make a hole in it with a screwdriver.
 - Run the wire end of the mains power cord several centimetres through the gland. Mount the cable gland in the adapter enclosure.
 - Connect the phase/line wire of the power cord to the inline fuse holder (e.g. with a WAGO terminal). Securely insert the other end of the fuse holder to the first `L` terminal on the green connector.
@@ -31,7 +31,7 @@ The BRP LAN adapter X3A connector must be hooked up to the P1/P2 or A2P user int
 - Cut off 4 pieces of flexible wire to around 5cm length. Denude the wires at both ends. This will be used to connect the relay unit to the SGR connector.
 - Securely insert the 4 wires into the `SG0` and `L`, and `SG1` and `L` terminals.
 - Slide, press and click the green terminal onto the PCB. Mount the PCB into the adapter enclosure with the 4 provided screws.
-- Take the cookie relay unit. Connect the SG0` and `L` wires to relay 1, and the `SG1` and `L` wires to relay 2.
+- Take the cookie relay unit. Connect the `SG0` and `L` wires to relay 1, and the `SG1` and `L` wires to relay 2.
 - Connect the cookie relay unit to the SGR cookie.  
 
 The end result should look something like this.
