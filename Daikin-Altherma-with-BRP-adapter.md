@@ -46,8 +46,9 @@ X10A | ESP32
 
   Depending on the version number of your Altherma 3, the X10A might be upside down. Locate pin #1 by looking for the encircled 1 printed on the circuit board.
 - Plug in the PTH cable, respecting the polarity of the connector. Be careful not to bend any pins!
+- Run a cable with at least 4 wires from the inside of the heat pump to the location you want to place the BRP adapter
 - Use the pluggable terminal blocks (or some other reliable form of connection) to connect the wire ends of the PTH cable to the cable running to the SGR cookie in the adapter. You only need to connect the 4 signal wires, you can cut off or wire wrap the `NC` wire (so it doesn't touch anything on the circuit board).
-- Connect the cable coming from the X10 connector the SGR cookie.
+- Connect the cable coming from the X10 connector the screw terminal of the SGR cookie according to the schematic bleow. Note: the wire colours in the schematic are for illustration only!
 
 ![](https://github.com/plan-d-io/SGR-dongle/blob/main/wiki/SGR%20dongle%20Altherma%20schematic.PNG?raw=true)
 
@@ -55,3 +56,11 @@ X10A | ESP32
 - Next to the heat pump mainboard, locate the screw terminals labeled `A2P USER INTERFACE` or `P1P2`
 - On the BRP adapter, locate the `X3A` connector (with additional `P/P1`and `N/P2` labels)
 - Run a single pair of twisted wire between the `A2P USER INTERFACE` terminal on the mainboard to the `X3A` connector on the BRP adapter. Polarity doesn't matter.
+
+## Step 4: finalising
+- Make sure all new or modified connections are safe and secure
+- Close up the heat pump again
+- Reapply power to the heat pump. The SGR cookie should receive power from the X10 connector and start up (LED going from red to green). The BRP adapter receives power through the P1/P2 interface, its LEDs should start blinking.
+- Connect the mains power cable to a 230V power outlet socket
+
+## Step 4: testing
