@@ -60,7 +60,7 @@ X10A | ESP32
 ![](images/sgr_x10a_pin1.PNG)
 
 - Plug in the PTH cable, respecting the polarity of the connector. Be careful not to bend any pins!
-- Run a cable with at least 4 wires from the inside of the heat pump to the location you want to place the BRP adapter
+- Run a cable with at least 4 wires from the inside of the heat pump to the location you want to place the BRP adapter. Do not forget to make this cable enter the BRP adapter enclosure through a cable gland!
 - Use the pluggable terminal blocks (or some other reliable form of connection) to connect the wire ends of the PTH cable to the cable running to the SGR cookie in the adapter. You only need to connect the 4 signal wires, you can cut off or wire wrap the `NC` wire (so it doesn't touch anything on the circuit board).
 
 ![](images/sgr_x10a_connected1.PNG)
@@ -72,7 +72,7 @@ X10A | ESP32
 ## Step 3: connect the BRP adapter to the P1/P2 (A2P) user interface
 - Next to the heat pump mainboard, locate the screw terminals labeled `A2P USER INTERFACE` or `P1P2`
 - On the BRP adapter, locate the `X3A` connector (with additional `P/P1`and `N/P2` labels)
-- Run a single pair of twisted wire between the `A2P USER INTERFACE` terminal on the mainboard to the `X3A` connector on the BRP adapter. Polarity doesn't matter.
+- Run a single pair of twisted wire between the `A2P USER INTERFACE` terminal on the mainboard to the `X3A` connector on the BRP adapter. Polarity doesn't matter. Do not forget to make this cable enter the BRP adapter enclosure through a cable gland!
 
 ![](images/sgr_p1p2.PNG)
 
