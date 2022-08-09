@@ -33,6 +33,7 @@ The BRP LAN adapter connects to the P1/P2 or A2P user interface, which also conn
 - Connect the cookie relay unit to the SGR cookie.  
 
 The end result should look something like this.
+![](images/sgr_prepared_brp.PNG)
 
 ## Step 2: connect the cookie to the Altherma mainboard
 - Disconnect power from the heat pump
