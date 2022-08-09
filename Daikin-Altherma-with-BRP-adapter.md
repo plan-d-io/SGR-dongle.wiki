@@ -41,10 +41,10 @@ The end result should look something like this.
 ## Step 2: connect the cookie to the Altherma mainboard
 - Disconnect power from the heat pump
 - Open up the heat pump to gain access to the main circuit board.
+- Locate the X10A connector on the mainboard. This is a 5-pin shrouded connector placed semi-central on the heat pump circuit board.  
 
 ![](images/sgr_x10a.PNG)
 
-- Locate the X10A connector on the mainboard. This is a 5-pin shrouded connector placed semi-central on the heat pump circuit board.  
   The X10A connector has the following pin-out:  
 
 X10A | ESP32
