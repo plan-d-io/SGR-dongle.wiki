@@ -1,13 +1,11 @@
-This guide shows you how to monitor and control Nibe F-series heatpumps with [Home Assistant](https://www.home-assistant.io/) through your local network, no Nibe Uplink cloud required. It uses a RS-485 equipped ESP32 flashed with the [Esphome-nibe component](https://github.com/elupus/esphome-nibe), mimicking the Nibe Modbus 40 device.
+This guide shows you how to monitor and control Nibe F-series heat pumps with [Home Assistant](https://www.home-assistant.io/) through your local network, no Nibe Uplink cloud required. It uses a RS-485 equipped ESP32 flashed with the [Esphome-nibe component](https://github.com/elupus/esphome-nibe), mimicking the Nibe Modbus 40 device.
 
 # Prerequisites
 > Note: this guide is meant for Windows users, but can be useful for Linux users as well.
-- [Install ESPhome on your computer](https://esphome.io/guides/installing_esphome.html). Make sure you have verified ESPhome works by running the `esphome version` command in a Windows command prompt.
-- [Install Git on your computer](https://git-scm.com/download/win). Make sure you have verified Git works by running the `git version` command in a Windows command prompt.
-- Download [this nibe.yaml file](https://gitlab.com/rescoopvpp/cofybox-sensor-data-automations/-/blob/main/Nibe/nibe.yaml) to your computer, on an easy accessible location (e.g. `C:\Temp`).
-- Connect the Nibe SGR cookie to your computer with USB.
+- [Install ESPhome on your computer](https://esphome.io/guides/installing_esphome.html). Make sure you have verified that ESPhome works by running the `esphome version` command in a Windows command prompt.
+- [Install Git on your computer](https://git-scm.com/download/win). Make sure you have verified that Git works by running the `git version` command in a Windows command prompt.
+- Download this [nibe.yaml file](https://gitlab.com/rescoopvpp/cofybox-sensor-data-automations/-/blob/main/Nibe/nibe.yaml) to your computer, and store it on an easy accessible location (e.g. `C:\Temp`).
 - Open a Windows command prompt, use the `cd` command to navigate to the directory (e.g. `cd C:\Temp`).
-- Identify the COM port the cookie is connected to by typing the `mode` command. You should see a device named `COMx`, with `x` a number, e.g. `COM3`.
 - Compile and upload the nibe.yaml file with the `esphome compile nibe.yaml`. ESPhome will download all the required components and compile the file. This is just a test to check if everything works. If this succeeds, you are ready for on-site installation.
 # Installation
 ### Tools required
@@ -54,7 +52,7 @@ mqtt:
 - Disconnect the ESP32 from your laptop.
 ## ESP32 RS-485 installation
 - Remove the entire front panel of the heat pump. Remove the cover panel below the heat pump display control unit.
-- Connect the ESP32 RS-485e (4 wires needed)
+- Connect the ESP32 RS-485 to the Nibe (4 wires needed)
 ![nibecookie.png](/nibecookie.png)
 - Connect the SGR relays (4 wires needed)(only required if you want to use the Smart Grid Ready functions)
 ![nibesgr.png](/nibesgr.png)
@@ -78,9 +76,11 @@ mqtt:
 - Find a sensor called `BT1 Outdoor Temperature`. Click on it. Enable the sensor.
 - Do the same for the following sensors:
 -- `Alarm`
--- `BT50 Room Temperature`
--- `BT7 HW Top`
+-- `BT50 Room Temperature` (thermostat room temperature)
+-- `BT7 HW Top` (DHW buffer temperature)
 -- `SG Ready input A`
 -- `SG Ready input A`
 -- `State SG Ready`
 Note that the exact name of the sensor may differ depending on the type of heat pump.
+## Modbus errors
+Nibe heat pumps use a hacked version of the standard Modbus protocol, and require an immediate acknowledgment from connected devices. The Nibe ESPhome component implements this functionality. However, when wifi connection is lost or the HA instance is unavailable, the ESP32 might reboot and miss an acknowledgment, which will make the Nibe heatpump throw an error 251 (Modbus error) and stop normal operation. It can be useful to implement an automation in HA triggered by error 251 and calling the reset service.
