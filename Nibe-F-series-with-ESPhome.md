@@ -1,5 +1,7 @@
+This guide shows you how to monitor and control Nibe F-series heatpumps with [Home Assistant](https://www.home-assistant.io/) through your local network, no Nibe Uplink cloud required. It uses a RS-485 equipped ESP32 flashed with the [Esphome-nibe component](https://github.com/elupus/esphome-nibe), mimicking the Nibe Modbus 40 device.
+
 # Prerequisites
-Note: this guide is meant for Windows users, but can be useful for other users as well
+> Note: this guide is meant for Windows users, but can be useful for Linux users as well.
 - [Install ESPhome on your computer](https://esphome.io/guides/installing_esphome.html). Make sure you have verified ESPhome works by running the `esphome version` command in a Windows command prompt.
 - [Install Git on your computer](https://git-scm.com/download/win). Make sure you have verified Git works by running the `git version` command in a Windows command prompt.
 - Download [this nibe.yaml file](https://gitlab.com/rescoopvpp/cofybox-sensor-data-automations/-/blob/main/Nibe/nibe.yaml) to your computer, on an easy accessible location (e.g. `C:\Temp`).
@@ -9,34 +11,34 @@ Note: this guide is meant for Windows users, but can be useful for other users a
 - Compile and upload the nibe.yaml file with the `esphome run nibe.yaml --device COM3`. ESPhome will download all the required components, compile the file and flash the SGR cookie. This is just a test to check if everything works. If this succeeds, you are ready for on-site installation.
 # Installation
 ### Tools required
-- A Nibe SGR cookie, consisting out of:
--- [M5STACK Atomic RS-485 Kit](https://www.tinytronics.nl/shop/en/communication-and-signals/serial/rs-485/m5stack-atomic-rs-485-kit-m5atom-lite-included)
--- [M5STACK 2-Relay Unit](https://www.tinytronics.nl/shop/en/platforms-and-systems/m5stack/unit/m5stack-2-relay-unit)
-- A USB-C cable
+- A ESP32 RS-485 dongle, e.g.:
+  - [M5STACK Atomic RS-485 Kit](https://www.tinytronics.nl/shop/en/communication-and-signals/serial/rs-485/m5stack-atomic-rs-485-kit-m5atom-lite-included)
+  - [M5STACK 2-Relay Unit](https://www.tinytronics.nl/shop/en/platforms-and-systems/m5stack/unit/m5stack-2-relay-unit) (only required if you want to use the Smart Grid Ready functions)
+- A USB-C cable (included in the M5Stack kit)
 - Some small electrical cabling, preferably twisted pair 2 wires
 - A wire stripper
 - A small flathead screwdriver
 - Some Torx and/or hex keys
 
-## COFY-box installation
-- Install and deploy the COFY-box
-- Find and write down the IP address of the COFY-box on the local network
-## Nibe SGR cookie preparation
+## Home Assistant installation
+- Make sure you have [installed Home Assistant](https://www.home-assistant.io/installation/) and that it is running
+- Find and write down the IP address of your Home Assistant (HA) instance on your local network
+## ESP32 RS-485 dongle preparation
 - On your laptop, open the [nibe.yaml file](https://gitlab.com/rescoopvpp/cofybox-sensor-data-automations/-/blob/main/Nibe/nibe.yaml) and edit the following lines
--- Fill in the WiFi SSID and password of the network you want the cookie to connect to
+-- Fill in the WiFi SSID and password of your local network
 ```
 wifi:
   ssid: "yourssidhere"
   password: "yourpasswordhere"
 ```
--- Fill in the IP of the COFY-box after `broker`
+-- If you have set up a MQTT broker and you want to control the Nibe through MQTT, uncomment these lines and fill in the IP of your HA instance after `broker`.
 ```
 mqtt:
   broker: 192.168.4.1
   discovery: true
   on_json_message:
 ```
--- Again, fill in the IP of the COFY-box after `ip`
+-- Fill in the IP of your HA instance after `ip`
 ```
   udp:
     # The target address(s) to send data to. May also be multicast addresses.
@@ -44,10 +46,10 @@ mqtt:
       - ip: 192.168.1.59
         port: 9999
 ```
-- Connect the Nibe SGR cookie to your computer with the USB cable.
+- Connect the ESP32 to your computer with the USB cable.
 - Open a Windows command prompt, use the `cd` command to navigate to the directory where the nibe.yaml file is located (e.g. `cd C:\Temp`).
-- Identify the COM port the cookie is connected to by typing the `mode` command. You should see a device named `COMx`, with `x` a number, e.g. `COM3`.
-- Compile and upload the nibe.yaml file with the `esphome run nibe.yaml --device COM3`.
+- Identify the COM port the ESP32 is connected to by typing the `mode` command. You should see a device named `COMx`, with `x` a number, e.g. `COM3`.
+- Compile and upload the nibe.yaml file with the `esphome run nibe.yaml --device COMx`. E.g. if the connected port is `COM3` use ``esphome run nibe.yaml --device COM3`.
 - If you have performed the above steps succesfully, the cookie will connect to the wifi. In the debug output on your screen, you should see its IP address on the network. Note this down.
 - Disconnect the cookie from your laptop.
 ## Nibe SGR cookie installation
