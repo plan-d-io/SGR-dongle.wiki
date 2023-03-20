@@ -47,7 +47,7 @@ mqtt:
 - Connect the ESP32 to your computer with the USB cable.
 - Open a Windows command prompt, use the `cd` command to navigate to the directory where the nibe.yaml file is located (e.g. `cd C:\Temp`).
 - Identify the COM port the ESP32 is connected to by typing the `mode` command. You should see a device named `COMx`, with `x` a number, e.g. `COM3`.
-- Compile and upload the nibe.yaml file with the `esphome run nibe.yaml --device COMx`. E.g. if the connected port is `COM3` use ``esphome run nibe.yaml --device COM3`.
+- Compile and upload the nibe.yaml file with the `esphome run nibe.yaml --device COMx`. E.g. if the connected port is `COM3` use `esphome run nibe.yaml --device COM3`.
 - If you have performed the above steps successfully, the ESP32 will connect to the wifi. In the debug output on your screen, you should see its IP address on the network. Note this down.
 - Disconnect the ESP32 from your laptop.
 ## ESP32 RS-485 installation
