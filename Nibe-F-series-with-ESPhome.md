@@ -4,7 +4,7 @@ This guide shows you how to monitor and control Nibe F-series heat pumps with [H
 > Note: this guide is meant for Windows users, but can be useful for Linux users as well.
 - [Install ESPhome on your computer](https://esphome.io/guides/installing_esphome.html). Make sure you have verified that ESPhome works by running the `esphome version` command in a Windows command prompt.
 - [Install Git on your computer](https://git-scm.com/download/win). Make sure you have verified that Git works by running the `git version` command in a Windows command prompt.
-- Download this [nibe.yaml file](https://gitlab.com/rescoopvpp/cofybox-sensor-data-automations/-/blob/main/Nibe/nibe.yaml) to your computer, and store it on an easy accessible location (e.g. `C:\Temp`).
+- Download this [nibe.yaml file](https://github.com/plan-d-io/SGR-dongle/blob/main/nibe.yaml) to your computer, and store it on an easy accessible location (e.g. `C:\Temp`).
 - Open a Windows command prompt, use the `cd` command to navigate to the directory (e.g. `cd C:\Temp`).
 - Compile and upload the nibe.yaml file with `esphome compile nibe.yaml`. ESPhome will download all the required components and compile the file. This is just a test to check if everything works. If this succeeds, you are ready for on-site installation.
 # Installation
