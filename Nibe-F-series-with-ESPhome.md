@@ -22,7 +22,7 @@ This guide shows you how to monitor and control Nibe F-series heat pumps with [H
 - Make sure you have [installed Home Assistant](https://www.home-assistant.io/installation/) on a local device and that it is running
 - Find and write down the IP address of your Home Assistant (HA) instance on your local network
 ## ESP32 RS-485 dongle preparation
-- On your laptop, open the [nibe.yaml file](https://gitlab.com/rescoopvpp/cofybox-sensor-data-automations/-/blob/main/Nibe/nibe.yaml) and edit the following lines
+- On your laptop, open the [nibe.yaml file](https://github.com/plan-d-io/SGR-dongle/blob/main/nibe.yaml) and edit the following lines
 -- Fill in the WiFi SSID and password of your local network
 ```
 wifi:
